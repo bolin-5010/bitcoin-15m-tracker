@@ -3,7 +3,7 @@
   "source": "CF Benchmarks BRTI via Kalshi (authenticated)",
   "interval_minutes": 15,
   "price_definition": "mean BRTI index observations over 60 seconds before boundary",
-  "updated_at": "2026-12-22T03:19:29Z",
+  "updated_at": "2026-12-22T10:37:28Z",
   "samples": [
     {
       "time": "2026-10-26T06:30:00Z",
@@ -21544,6 +21544,38 @@
     {
       "time": "2026-12-22T03:15:00Z",
       "price": 45681.1765,
+      "price_type": "prior_60s_mean",
+      "source": "CF Benchmarks BRTI via Kalshi",
+      "observations": 60,
+      "seconds_covered": 60
+    },
+    {
+      "time": "2026-12-22T09:45:00Z",
+      "price": 45341.939,
+      "price_type": "prior_60s_mean",
+      "source": "CF Benchmarks BRTI via Kalshi",
+      "observations": 60,
+      "seconds_covered": 60
+    },
+    {
+      "time": "2026-12-22T10:00:00Z",
+      "price": 45322.9862,
+      "price_type": "prior_60s_mean",
+      "source": "CF Benchmarks BRTI via Kalshi",
+      "observations": 60,
+      "seconds_covered": 60
+    },
+    {
+      "time": "2026-12-22T10:15:00Z",
+      "price": 45352.958,
+      "price_type": "prior_60s_mean",
+      "source": "CF Benchmarks BRTI via Kalshi",
+      "observations": 60,
+      "seconds_covered": 60
+    },
+    {
+      "time": "2026-12-22T10:30:00Z",
+      "price": 45393.2658,
       "price_type": "prior_60s_mean",
       "source": "CF Benchmarks BRTI via Kalshi",
       "observations": 60,
